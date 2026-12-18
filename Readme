@@ -61,3 +61,7 @@ curl -L \
 - Stable direct download URLs follow the pattern:  
   `https://github.com/Embernet-ai/embernet-packages/releases/download/<tag>/<filename>`
 - This repository is public. Do **not** upload proprietary licensed binaries that cannot be redistributed.
+
+## License
+
+Our packaging and documentation are under the EmberNet Source License Agreement 1.0, see [LICENSE](LICENSE). Vendor software stays under its owner's terms, see [NOTICE](NOTICE).
